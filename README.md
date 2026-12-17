@@ -1,4 +1,4 @@
-![Furkan Uğurlu](./assets/orbit-flow.webp)
+![Furkan Uğurlu](./assets/orbit-code.webp)
 
 ## Hey, I'm Furkan 👋
 
@@ -18,7 +18,7 @@ I like working on both sides of the screen. On the front end, I care about small
 
 **Tools**
 
-<img src="./assets/androidstudio.png" height="36" alt="Android Studio"> <img src="./assets/vscode.png" height="36" alt="VS Code"> <img src="./assets/docker.png" height="36" alt="Docker"> <img src="./assets/git.png" height="36" alt="Git"> <img src="./assets/github.png" height="36" alt="GitHub">
+<img src="./assets/studio-current.png" height="36" alt="Android Studio"> <img src="./assets/vscode.png" height="36" alt="VS Code"> <img src="./assets/docker.png" height="36" alt="Docker"> <img src="./assets/git.png" height="36" alt="Git"> <img src="./assets/github.png" height="36" alt="GitHub">
 
 ## Let's connect
 
