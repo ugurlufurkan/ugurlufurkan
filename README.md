@@ -1,4 +1,4 @@
-![Furkan Uğurlu](./assets/orbit-name.gif)
+![Furkan Uğurlu](./assets/code-to-product.gif)
 
 ## Hey, I'm Furkan 👋
 
@@ -22,4 +22,4 @@ I like working on both sides of the screen. On the front end, I care about small
 
 ## Let's connect
 
-[<img src="./assets/linkedin.png" height="36" alt="LinkedIn">](https://www.linkedin.com/in/furkan-ugurlu-6164113a4/)
+[<img src="./assets/linkedin.png" height="36" alt="LinkedIn">](https://www.linkedin.com/in/furkan-ugurlu-6164113a4/) [<img src="./assets/work-email.png" height="36" alt="Work email">](mailto:furkan.ugurlu@aksiyonsoft.com.tr) [<img src="./assets/personal-email.png" height="36" alt="Personal email">](mailto:furkanugurlu6806@gmail.com)
