@@ -2,7 +2,7 @@
 
 ## Hey, I'm Furkan 👋
 
-I'm a developer from Aksaray, Türkiye, and an intern at **Aksiyon Soft**. I build Android apps, online stores, and web dashboards.
+I live in Aksaray, Türkiye, but I spend most of the academic year in Ankara for my studies. I'm a developer and an intern at **Aksiyon Soft**. I build Android apps, online stores, and web dashboards.
 
 I like working on both sides of the screen. On the front end, I care about small details like keeping a form easy to fill out on a phone. On the back end, I design REST APIs and PostgreSQL databases so the same data is available on mobile and web.
 
