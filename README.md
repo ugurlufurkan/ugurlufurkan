@@ -1,21 +1,25 @@
-![Furkan Uğurlu — Full-stack & Android Developer](./assets/horizon.png)
+![Furkan Uğurlu — Full-stack & Android Developer](./assets/sunset.gif)
 
 ## Hey, I'm Furkan 👋
 
-I'm a developer based in Aksaray, Türkiye, and an intern at **Aksiyon Soft**. I build Android apps and web tools, usually starting with something I'd like to use myself.
+I'm a developer from Aksaray, Türkiye, and an intern at **Aksiyon Soft**. I build Android apps, online stores, and web dashboards.
 
-In **UniTrack**, students can check their weekly schedule on a laptop and log attendance on their phone. I connected a Kotlin app and a Next.js portal to the same REST API so both show the same grades, deadlines, and attendance records.
+I like working on both sides of the screen. On the front end, I care about small details like keeping a form easy to fill out on a phone. On the back end, I design REST APIs and PostgreSQL databases so the same data is available on mobile and web.
 
 ## My toolkit
 
-**Android & web**
+**Languages**
 
-<img src="./assets/client.png" width="392" alt="Kotlin, Android Studio, TypeScript, JavaScript, React, Next.js and Tailwind CSS">
+<img src="./assets/kotlin.png" height="36" alt="Kotlin"> <img src="./assets/typescript.png" height="36" alt="TypeScript"> <img src="./assets/javascript.png" height="36" alt="JavaScript"> <img src="./assets/html.png" height="36" alt="HTML"> <img src="./assets/css.png" height="36" alt="CSS">
 
-**Backend & tools**
+**Frameworks & backend**
 
-<img src="./assets/server.png" width="392" alt="Node.js, Express, PostgreSQL, Docker, Git, GitHub and VS Code">
+<img src="./assets/react.png" height="36" alt="React"> <img src="./assets/nextjs.png" height="36" alt="Next.js"> <img src="./assets/tailwindcss.png" height="36" alt="Tailwind CSS"> <img src="./assets/nodejs.png" height="36" alt="Node.js"> <img src="./assets/express.png" height="36" alt="Express"> <img src="./assets/postgresql.png" height="36" alt="PostgreSQL">
+
+**Tools**
+
+<img src="./assets/androidstudio.png" height="36" alt="Android Studio"> <img src="./assets/vscode.png" height="36" alt="VS Code"> <img src="./assets/docker.png" height="36" alt="Docker"> <img src="./assets/git.png" height="36" alt="Git"> <img src="./assets/github.png" height="36" alt="GitHub">
 
 ## Let's connect
 
-Working on an Android app or a tool for students? [Message me on LinkedIn ↗](https://www.linkedin.com/in/furkan-ugurlu-6164113a4/)
+[<img src="./assets/linkedin.png" height="36" alt="LinkedIn">](https://www.linkedin.com/in/furkan-ugurlu-6164113a4/)
