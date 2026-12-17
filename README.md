@@ -1,4 +1,4 @@
-![Furkan Uğurlu — Full-stack & Android Developer](./assets/orbit-to-code.gif)
+![Furkan Uğurlu](./assets/orbit-name.gif)
 
 ## Hey, I'm Furkan 👋
 
