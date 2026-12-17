@@ -1,4 +1,4 @@
-![Furkan Uğurlu](./assets/code-to-product.gif)
+![Furkan Uğurlu](./assets/code-60.webp)
 
 ## Hey, I'm Furkan 👋
 
