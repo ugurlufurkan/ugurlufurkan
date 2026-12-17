@@ -1,4 +1,4 @@
-![Furkan Uğurlu](./assets/code-60.webp)
+![Furkan Uğurlu](./assets/orbit-flow.webp)
 
 ## Hey, I'm Furkan 👋
 
