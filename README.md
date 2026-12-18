@@ -18,7 +18,7 @@ I like working on both sides of the screen. On the front end, I care about small
 
 **Tools**
 
-<img src="./assets/studio-current.png" height="36" alt="Android Studio"> <img src="./assets/vscode-brand.png" height="36" alt="VS Code"> <img src="./assets/docker-brand.png" height="36" alt="Docker"> <img src="./assets/git-brand.png" height="36" alt="Git"> <img src="./assets/github-brand.png" height="36" alt="GitHub">
+<img src="./assets/studio-current.png" height="36" alt="Android Studio"> <img src="./assets/vscode-brand.png" height="36" alt="VS Code"> <img src="./assets/docker-desktop-blue.png" height="36" alt="Docker"> <img src="./assets/git-brand.png" height="36" alt="Git"> <img src="./assets/github-brand.png" height="36" alt="GitHub">
 
 ## Let's connect
 
