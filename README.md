@@ -10,16 +10,16 @@ I like working on both sides of the screen. On the front end, I care about small
 
 **Languages**
 
-<img src="./assets/kotlin.png" height="36" alt="Kotlin"> <img src="./assets/typescript.png" height="36" alt="TypeScript"> <img src="./assets/javascript.png" height="36" alt="JavaScript"> <img src="./assets/html.png" height="36" alt="HTML"> <img src="./assets/css.png" height="36" alt="CSS">
+<img src="./assets/kotlin-brand.png" height="36" alt="Kotlin"> <img src="./assets/typescript-brand.png" height="36" alt="TypeScript"> <img src="./assets/javascript-brand.png" height="36" alt="JavaScript"> <img src="./assets/html-brand.png" height="36" alt="HTML"> <img src="./assets/css-brand.png" height="36" alt="CSS">
 
 **Frameworks & backend**
 
-<img src="./assets/react.png" height="36" alt="React"> <img src="./assets/nextjs.png" height="36" alt="Next.js"> <img src="./assets/tailwindcss.png" height="36" alt="Tailwind CSS"> <img src="./assets/nodejs.png" height="36" alt="Node.js"> <img src="./assets/express.png" height="36" alt="Express"> <img src="./assets/postgresql.png" height="36" alt="PostgreSQL">
+<img src="./assets/react-brand.png" height="36" alt="React"> <img src="./assets/nextjs-brand.png" height="36" alt="Next.js"> <img src="./assets/tailwindcss-brand.png" height="36" alt="Tailwind CSS"> <img src="./assets/nodejs-brand.png" height="36" alt="Node.js"> <img src="./assets/express-brand.png" height="36" alt="Express"> <img src="./assets/postgresql-brand.png" height="36" alt="PostgreSQL">
 
 **Tools**
 
-<img src="./assets/studio-current.png" height="36" alt="Android Studio"> <img src="./assets/vscode.png" height="36" alt="VS Code"> <img src="./assets/docker.png" height="36" alt="Docker"> <img src="./assets/git.png" height="36" alt="Git"> <img src="./assets/github.png" height="36" alt="GitHub">
+<img src="./assets/studio-current.png" height="36" alt="Android Studio"> <img src="./assets/vscode-brand.png" height="36" alt="VS Code"> <img src="./assets/docker-brand.png" height="36" alt="Docker"> <img src="./assets/git-brand.png" height="36" alt="Git"> <img src="./assets/github-brand.png" height="36" alt="GitHub">
 
 ## Let's connect
 
-[<img src="./assets/linkedin.png" height="36" alt="LinkedIn">](https://www.linkedin.com/in/furkan-ugurlu-6164113a4/) [<img src="./assets/work-email.png" height="36" alt="Work email">](mailto:furkan.ugurlu@aksiyonsoft.com.tr) [<img src="./assets/personal-email.png" height="36" alt="Personal email">](mailto:furkanugurlu6806@gmail.com)
+[<img src="./assets/linkedin-brand.png" height="36" alt="LinkedIn">](https://www.linkedin.com/in/furkan-ugurlu-6164113a4/) [<img src="./assets/work-email.png" height="36" alt="Work email">](mailto:furkan.ugurlu@aksiyonsoft.com.tr) [<img src="./assets/personal-email.png" height="36" alt="Personal email">](mailto:furkanugurlu6806@gmail.com)
