@@ -1,4 +1,4 @@
-![Furkan Uğurlu](./assets/task-morph.webp)
+![Furkan Uğurlu](./assets/return-orbit.webp)
 
 ## Hey, I'm Furkan 👋
 
